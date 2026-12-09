@@ -45,7 +45,7 @@ else
 fi
 cd "$tempdir"
 
-url=https://raw.githubusercontent.com/aquaproj/aqua-installer/c4b4103e24fc1a5271e45efb5e80190c7871362a/aqua-installer # v4.2.0
+url=https://raw.githubusercontent.com/aquaproj/aqua-installer/966f80266c2191b1b85ff936343ebb7b6d5b9ac1/aqua-installer # v4.2.1
 
 if has_command curl; then
 	curl --retry 5 -sSfL -O "$url"
